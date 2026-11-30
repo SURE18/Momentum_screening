@@ -1,0 +1,22 @@
+[project]
+name = "momentum-index"
+version = "0.1.0"
+description = "Non-interactive, scheduler-friendly Nifty Momentum score calculator modeled on Nifty Midcap150 Momentum 50 methodology"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.0",
+    "python-dateutil>=2.9.0",
+    "requests>=2.31.0",
+    "yfinance>=0.2.40",
+]
+
+[project.scripts]
+momentum-score = "momentum_score:main"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

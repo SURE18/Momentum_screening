@@ -1,0 +1,14 @@
+# Sample plain text ticker universe for Momentum scoring
+# Comments starting with # and blank lines are ignored
+# Tickers can be provided with or without .NS suffix
+
+RELIANCE
+TCS.NS
+INFY
+HDFCBANK
+ICICIBANK
+BHARTIARTL.NS
+ITC
+SBIN
+LT
+SUNPHARMA
